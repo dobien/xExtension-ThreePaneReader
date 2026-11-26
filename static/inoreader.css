@@ -468,7 +468,7 @@ header.header .item.configure .dropdown-toggle
     display: inline-flex !important;
     align-items: center;
     justify-content: center;
-    background: #16191C !important;
+    background: transparent !important;
     border-radius: 6px !important;
     padding: 6px !important;
 }
@@ -647,13 +647,11 @@ html body #stream .flux_header .item.link > a {
 
 /* Inoreader'dan alınan birebir tipografi, ağırlık, renk ve dekorasyon kilitleri */
 html body #stream .flux_header .item-element.title {
-    font-family: 'OpenSans', 'Open Sans', sans-serif !important;
-    font-size: 13.2px !important;
-    font-weight: 700 !important;
-    color: #C1C4C7 !important;
-    line-height: 17.6px !important;
-    
-    /* İnce dekorasyon detaylarının eşitlemesi */
+    font-family: inherit !important;
+    font-size: inherit !important;
+    font-weight: inherit !important;
+    line-height: inherit !important;
+
     font-style: normal !important;
     text-transform: none !important;
     text-decoration: none !important;
@@ -663,20 +661,17 @@ html body #stream .flux_header .item-element.title {
 
 /* Hover durumunda rengin bozulmasını engelleme */
 html body #stream .flux_header .item-element.title:hover {
-    color: #C1C4C7 !important;
     text-decoration: none !important;
 }
 
 /* Okunmuş (Read) makale başlığı */
 html body #stream .flux:not(.not_read) .flux_header .item-element.title,
 html body #stream .flux.read .flux_header .item-element.title {
-    color: rgb(128, 126, 163) !important;
     opacity: 0.5 !important;
 }
 
 /* Okunmamış (Unread) makale başlığı */
 html body #stream .flux.not_read .flux_header .item-element.title {
-    color: rgb(193, 196, 199) !important;
     opacity: 1 !important;
 }
 
@@ -688,38 +683,8 @@ html body #stream .flux_header:hover a:has(.websiteName) {
     border: none !important;
 }
 
-/* ==========================================================================
-   GENEL ARKA PLAN RENGİ — #16191C
-   Tema (dark.css) tamamen CSS değişkenleriyle çalışıyor. Koyu yüzey
-   renklerini :root'tan ezerek tüm arayüzü tek noktadan #16191C yapıyoruz;
-   !important temanın değerlerini geçer, böylece tek tek element kuralına
-   gerek kalmaz. Hover/aktif tonları temanın kendi (mavi) vurgusundan gelir.
-   ========================================================================== */
-:root {
-    --frss-background-color: #16191C !important;
-    --frss-background-color-transparent: #16191Caa !important;
-    --background-color-light: #16191C !important;
-    --background-color-grey: #16191C !important;
-    --dark-background-color1: #16191C !important;
-    --dark-background-color16: #16191C !important;
-
-    /* Hover tonları taban renkten biraz açık olsun ki ayrım belli olsun */
-    --background-color-flux-hover: #1e232a !important;
-    --unread-article-background-color-hover: #1e232a !important;
-    --favorite-article-background-color-hover: #1e232a !important;
-}
-
-/* Güvenlik ağı: değişken kullanmayan ana kapsayıcıları da garanti altına al. */
-html body,
-html body #global,
-html body .nav_menu,
-html body #stream,
-html body #aside_feed,
-html body #sidebar,
-html body #inoreadercontainer,
-html body .dropdown-menu {
-    background-color: #16191C !important;
-}
+/* Ветка reed-compat: жёсткие цвета расширения убраны, палитру даёт тема (Reed).
+   Оставлены только прозрачные/полупрозрачные нейтральные фоны и раскладка. */
 
 /* Sol menü: okunmamış makalesi olan kategori başlığını kalın yap.
    data-unread="0" (tamamı okunmuş) ise dokunma. Sadece kategoriler
