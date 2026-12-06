@@ -453,15 +453,16 @@ header.header .item.title
     display: none !important;
 }
 
-/* Search box lives in the sidebar under the feeds buttons */
-header.header .item.search
+/* Search box lives in the sidebar under the feeds buttons; same insets as the tree items */
+.aside_feed > .item.search
 {
     display: block !important;
-    margin: 0 0.5rem 0.5rem;
+    margin: 0.25rem 0.5rem 0.5rem;
     padding: 0 !important;
+    width: auto !important;
 }
 
-header.header .item.search .stick
+.aside_feed > .item.search .stick
 {
     margin: 0;
     max-width: none;
