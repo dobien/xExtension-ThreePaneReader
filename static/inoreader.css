@@ -447,11 +447,25 @@ header.header
     z-index: 99999 !important;
 }
 
-/* Hide the logo and the search box; keep only the gear (configure) dropdown. */
-header.header .item.title,
-header.header .item.search
+/* Hide the logo; keep the search box (moved into the sidebar by JS) and the gear. */
+header.header .item.title
 {
     display: none !important;
+}
+
+/* Search box lives in the sidebar under the feeds buttons */
+header.header .item.search
+{
+    display: block !important;
+    margin: 0 0.5rem 0.5rem;
+    padding: 0 !important;
+}
+
+header.header .item.search .stick
+{
+    margin: 0;
+    max-width: none;
+    width: 100%;
 }
 
 header.header .item.configure

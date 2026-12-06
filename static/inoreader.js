@@ -41,6 +41,13 @@
 
         _started = true;
 
+        // Move the header search box into the sidebar, right under the feeds buttons
+        var searchItem = document.querySelector("header.header .item.search");
+        var feedsButtons = document.querySelector(".aside_feed .stick.configure-feeds");
+        if (searchItem && feedsButtons) {
+            feedsButtons.insertAdjacentElement("afterend", searchItem);
+        }
+
         var tagsSection = document.getElementById("tags");
         if (tagsSection)
             tagsSection.remove();
