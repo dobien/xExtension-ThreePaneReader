@@ -57,6 +57,11 @@
             return;
         }
 
+        // FreshRSS core scrolls the whole page to "stick" the opened article to the top
+        // (toggleContent). In the three-pane layout the article opens in the side panel,
+        // so that page scroll is wrong and makes the layout jump — disable it here only.
+        window.context.sticky_post = false;
+
         var stream = document.getElementById("stream");
         var content = stream.querySelector(".flux.current");
         var html = content ? content.querySelector(".flux_content").innerHTML : "";
