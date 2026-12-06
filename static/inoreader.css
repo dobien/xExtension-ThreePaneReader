@@ -726,5 +726,5 @@ html body #stream .flux_header .item.website {
     pointer-events: none !important;
 }
 html body #stream .flux_header .item.website a {
-    pointer-events: auto !important;
+    pointer-events: none !important;
 }
